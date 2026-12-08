@@ -44,12 +44,6 @@
 4. **Just want a tool?** [apkdl_rs](https://github.com/NoNameBuilder/apkdl_rs) does one job.
 5. Older repos below the pins are mostly archaeology — forks kept for reference, not the current story.
 
-## 🧰 Smaller tools
-
-- [`surf-gui`](https://github.com/NoNameBuilder/surf-gui) — GUI front-end for `surf` using rofi
-- [`Linux-Distro-Converter`](https://github.com/NoNameBuilder/Linux-Distro-Converter) — convert one distro into another supported one
-- [`fastboot-maker`](https://github.com/NoNameBuilder/fastboot-maker) — patch `recovery.img` for dynamic-partition Samsung devices with avbtool + magiskboot
-
 ## 📊 Stats
 
 <div align="center">
