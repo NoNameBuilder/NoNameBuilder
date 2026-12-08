@@ -24,6 +24,7 @@
 - **Operating systems & kernels** — bootloaders, loaders, drivers, filesystems, QEMU harnesses
 - **Android tinkering** — recovery trees, custom kernels, build automation
 - **Small sharp tools** — single-binary CLIs for downloading, patching and poking things
+- **Vibecode :)** — use OpenCode + 9Router
 
 ## Featured projects
 
