@@ -2,14 +2,15 @@
 
 # 👋 NoNameBuilder
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&pause=1200&random=false&width=720&lines=XNU+%2F+Darwin+on+phones+that+never+shipped+it;Galaxy+A71+(SM-A715F)+%C2%B7+Galaxy+S25+(SM-S931B+%2F+pa1q);arm64+bare-metal+%C2%B7+QEMU+harnesses+%C2%B7+Rust+%2F+Go+%2F+C" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&pause=1200&random=false&width=720&lines=I+make+old+phones+boot+new+things;Low-level+systems+%C2%B7+Android+%C2%B7+arm64;Rust+%C2%B7+Go+%C2%B7+C+%C2%B7+Python;If+it+has+a+bootloader%2C+I%27ll+poke+it" alt="Typing SVG" />
 
-**Low-level bring-up, mostly getting Apple systems to boot on Qualcomm Android hardware — and writing down exactly how far each thing got.**
+**I build low-level stuff — kernels, bootloaders, device bring-up and small tools that do one job well.**
 
 [![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)](#)
 [![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)](#)
 [![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)](#)
 [![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](#)
+[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](#)
 [![arm64](https://img.shields.io/badge/arm64-1f6feb?style=for-the-badge)](#)
 [![QEMU](https://img.shields.io/badge/QEMU-FF6600?style=for-the-badge)](#)
 
@@ -17,26 +18,33 @@
 
 ---
 
-## 🚀 Featured work
+## 🔨 What I do
+
+- 🛠️ **Device bring-up** — getting new systems booting on phones that were never meant to run them
+- ⚙️ **Operating systems & kernels** — bootloaders, loaders, drivers, filesystems, QEMU harnesses
+- 📱 **Android tinkering** — recovery trees, custom kernels, build automation
+- 🧰 **Small sharp tools** — single-binary CLIs for downloading, patching and poking things
+
+## 🚀 Featured projects
 
 | Project | What it is |
 |---------|------------|
-| [**hakios**](https://github.com/NoNameBuilder/hakios) | Apple's XNU kernel (Darwin 26/27) on Qualcomm phones + QEMU: loader, UEFI port, drivers and APFS. No Apple firmware, IPSWs or images included. |
-| [**OneiOS**](https://github.com/NoNameBuilder/OneiOS) | iOS 27 beside One UI on a rooted Galaxy S25 (SM-S931B): source-built XNU hosted as a process on One UI's kernel, switchable back with a reboot. |
-| [**pa1q-baremetal**](https://github.com/NoNameBuilder/pa1q-baremetal) | The bare-metal track for the S25: kernel-only late-load from a running Android kernel, EL1 handoff stub, ADT, framebuffer. Nothing flashed. |
-| [**UniXNU-a71**](https://github.com/NoNameBuilder/UniXNU-a71) | iPadOS 17 kernel boot parts for the Galaxy A71 (SM-A715F): firmware, HakiOS loader, kernel and boot image. |
-| [**oneios-metal-build**](https://github.com/NoNameBuilder/oneios-metal-build) | CI builds of OneiOS's Metal + capture plug-ins for the iPhone X (16.5) guest. |
+| [**hakios**](https://github.com/NoNameBuilder/hakios) | A phone operating-system port: loader, UEFI port, drivers and APFS for Qualcomm hardware (Galaxy A71) + QEMU. No proprietary firmware included. |
+| [**OneiOS**](https://github.com/NoNameBuilder/OneiOS) | Running a second OS beside One UI on a rooted Galaxy S25 — hosted on Android's kernel, switchable back with a reboot. Nothing flashed. |
+| [**pa1q-baremetal**](https://github.com/NoNameBuilder/pa1q-baremetal) | Bare-metal boot experiments on the Galaxy S25: a kernel-only late-load from a running Android kernel, EL1 handoff, framebuffer. |
+| [**UniXNU-a71**](https://github.com/NoNameBuilder/UniXNU-a71) | Boot parts (firmware, loader, kernel, boot image) for bringing a new system up on the Galaxy A71. |
+| [**oneios-metal-build**](https://github.com/NoNameBuilder/oneios-metal-build) | CI builds of graphics + capture plug-ins for the OneiOS guest. |
 | [**apkdl_rs**](https://github.com/NoNameBuilder/apkdl_rs) | APK downloader in Rust — Play Store, APKMirror, APKPure, tried in order. |
 
 ## 🧭 Where to start
 
-1. **Want the big picture?** Read the status tables in [hakios](https://github.com/NoNameBuilder/hakios) — "seen on a phone", "runs in QEMU" and "passes host tests" are kept as three different claims.
-2. **S25 / pa1q?** [OneiOS](https://github.com/NoNameBuilder/OneiOS) is the hosted path; [pa1q-baremetal](https://github.com/NoNameBuilder/pa1q-baremetal) is the no-flash, EL1-handoff path.
-3. **A71?** [UniXNU-a71](https://github.com/NoNameBuilder/UniXNU-a71) builds on the hakios loader.
+1. **Want the big picture?** Start with [hakios](https://github.com/NoNameBuilder/hakios) — status tables keep "seen on a phone", "runs in QEMU" and "passes host tests" as three different claims.
+2. **On a Galaxy S25?** [OneiOS](https://github.com/NoNameBuilder/OneiOS) is the no-flash hosted path; [pa1q-baremetal](https://github.com/NoNameBuilder/pa1q-baremetal) is the bare-metal one.
+3. **On a Galaxy A71?** [UniXNU-a71](https://github.com/NoNameBuilder/UniXNU-a71).
 4. **Just want a tool?** [apkdl_rs](https://github.com/NoNameBuilder/apkdl_rs) does one job.
 5. Older repos below the pins are mostly archaeology — forks kept for reference, not the current story.
 
-## 🔧 Smaller tools
+## 🧰 Smaller tools
 
 - [`surf-gui`](https://github.com/NoNameBuilder/surf-gui) — GUI front-end for `surf` using rofi
 - [`Linux-Distro-Converter`](https://github.com/NoNameBuilder/Linux-Distro-Converter) — convert one distro into another supported one
