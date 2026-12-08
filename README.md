@@ -1,6 +1,6 @@
 <div align="center">
 
-# 👋 NoNameBuilder
+# NoNameBuilder
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&pause=1200&random=false&width=720&lines=I+make+old+phones+boot+new+things;Low-level+systems+%C2%B7+Android+%C2%B7+arm64;Rust+%C2%B7+Go+%C2%B7+C+%C2%B7+Python;If+it+has+a+bootloader%2C+I%27ll+poke+it" alt="Typing SVG" />
 
@@ -18,14 +18,14 @@
 
 ---
 
-## 🔨 What I do
+## What I do
 
-- 🛠️ **Device bring-up** — getting new systems booting on phones that were never meant to run them
-- ⚙️ **Operating systems & kernels** — bootloaders, loaders, drivers, filesystems, QEMU harnesses
-- 📱 **Android tinkering** — recovery trees, custom kernels, build automation
-- 🧰 **Small sharp tools** — single-binary CLIs for downloading, patching and poking things
+- **Device bring-up** — getting new systems booting on phones that were never meant to run them
+- **Operating systems & kernels** — bootloaders, loaders, drivers, filesystems, QEMU harnesses
+- **Android tinkering** — recovery trees, custom kernels, build automation
+- **Small sharp tools** — single-binary CLIs for downloading, patching and poking things
 
-## 🚀 Featured projects
+## Featured projects
 
 | Project | What it is |
 |---------|------------|
@@ -36,7 +36,7 @@
 | [**oneios-metal-build**](https://github.com/NoNameBuilder/oneios-metal-build) | CI builds of graphics + capture plug-ins for the OneiOS guest. |
 | [**apkdl_rs**](https://github.com/NoNameBuilder/apkdl_rs) | APK downloader in Rust — Play Store, APKMirror, APKPure, tried in order. |
 
-## 🧭 Where to start
+## Where to start
 
 1. **Want the big picture?** Start with [hakios](https://github.com/NoNameBuilder/hakios) — status tables keep "seen on a phone", "runs in QEMU" and "passes host tests" as three different claims.
 2. **On a Galaxy S25?** [OneiOS](https://github.com/NoNameBuilder/OneiOS) is the no-flash hosted path; [pa1q-baremetal](https://github.com/NoNameBuilder/pa1q-baremetal) is the bare-metal one.
@@ -44,7 +44,7 @@
 4. **Just want a tool?** [apkdl_rs](https://github.com/NoNameBuilder/apkdl_rs) does one job.
 5. Older repos below the pins are mostly archaeology — forks kept for reference, not the current story.
 
-## 📊 Stats
+## Stats
 
 <div align="center">
 
